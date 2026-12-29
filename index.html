@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MySocial — Il tuo mondo, i tuoi amici</title>
+  <link rel="icon" type="image/jpeg" href="logo.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <img src="logo.jpg" alt="Logo MySocial" class="brand-logo">
+      <div>
+        <h1>MySocial</h1>
+        <p class="slogan">Il tuo mondo, i tuoi amici.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sezione 1: Home -->
+  <section id="view-home" class="view active">
+    <div class="stories">
+      <div class="story"><div class="story-avatar a1"></div><span>Giulia</span></div>
+      <div class="story"><div class="story-avatar a2"></div><span>Marco</span></div>
+      <div class="story"><div class="story-avatar a3"></div><span>Sara</span></div>
+      <div class="story"><div class="story-avatar a4"></div><span>Luca</span></div>
+      <div class="story"><div class="story-avatar a5"></div><span>Emma</span></div>
+    </div>
+
+    <main class="feed">
+      <article class="card">
+        <div class="card-header">
+          <div class="story-avatar a2 small"></div>
+          <div>
+            <strong>Marco</strong>
+            <p class="subtext">💜 In cammino verso casa</p>
+          </div>
+        </div>
+        <p>Che tramonto oggi dal ponte! Pensavo a voi 🌅</p>
+        <div class="card-actions">
+          <button type="button" class="like-btn">❤️ <span>12</span></button>
+          <button type="button" class="ghost-btn">💬 3</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-header">
+          <div class="story-avatar a3 small"></div>
+          <div>
+            <strong>Sara</strong>
+            <p class="subtext">🎧 Ascoltando musica • Con consenso attivo</p>
+          </div>
+        </div>
+        <p>Ho scoperto una canzone che mi ricorda il nostro viaggio 🎶</p>
+        <div class="card-actions">
+          <button type="button" class="like-btn">❤️ <span>8</span></button>
+          <button type="button" class="ghost-btn">💬 5</button>
+        </div>
+      </article>
+    </main>
+  </section>
+
+  <!-- Sezione 2: Amici e Relazioni -->
+  <section id="view-friends" class="view">
+    <div class="card">
+      <h2>Amici e Relazioni</h2>
+      <p class="subtext">Uno spazio intimo per chi ti vuole bene, senza gara ai follower.</p>
+    </div>
+    <div class="card">
+      <h3>💌 Collegamento partner</h3>
+      <p>Stato: <strong>In relazione</strong> — avviso dolce quando entra il partner (sempre gestibile da te).</p>
+    </div>
+  </section>
+
+  <!-- Sezione 3: Messaggi e Assistente AI -->
+  <section id="view-chat" class="view">
+    <div class="card">
+      <h2>Messaggi</h2>
+      <p class="subtext">Testo, audio, foto e riflessioni condivise con calma.</p>
+      <div id="chat-messages" class="chat-box">
+        <div class="msg"><strong>Sara:</strong> Ci vediamo stasera per una tisana?</div>
+      </div>
+      <form id="chat-form" class="chat-form">
+        <input id="chat-input" type="text" placeholder="Scrivi un messaggio..." required>
+        <button type="submit">Invia</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>🤖 Assistente AI ("Secondo parere")</h3>
+      <p class="subtext">Spunto di riflessione, mai una verità assoluta.</p>
+      <textarea id="ai-input" rows="3" placeholder="Incolla qui un pezzo di conversazione da rileggere con calma..."></textarea>
+      <button type="button" id="ai-btn" class="secondary-btn">Chiedi uno spunto</button>
+      <p id="ai-output" class="ai-box"></p>
+    </div>
+  </section>
+
+  <!-- Sezione 4: Profilo e Wrapped -->
+  <section id="view-profile" class="view">
+    <div class="card">
+      <h2>Il mio profilo</h2>
+      <p class="subtext">Personalizza il tuo stato, l'attività e la privacy.</p>
+      <label class="label" for="status-select">Cosa sto facendo ora:</label>
+      <select id="status-select" class="input">
+        <option value="☕ Prendendo un caffè">☕ Prendendo un caffè</option>
+        <option value="📚 Studiando o lavorando">📚 Studiando o lavorando</option>
+        <option value="🚶 In cammino">🚶 In cammino</option>
+        <option value="🛋️ Relax a casa">🛋️ Relax a casa</option>
+      </select>
+      <p id="current-status" class="highlight">Stato attuale: ☕ Prendendo un caffè</p>
+    </div>
+
+    <div class="card">
+      <h3>✨ Wrapped del periodo</h3>
+      <p>I momenti più belli e le chiacchierate più frequenti con il tuo cerchio ristretto.</p>
+    </div>
+  </section>
+
+  <!-- Menu in basso -->
+  <nav class="bottom-nav" aria-label="Navigazione principale">
+    <button type="button" class="nav-item active" data-target="view-home">🏠<span>Home</span></button>
+    <button type="button" class="nav-item" data-target="view-friends">👥<span>Amici</span></button>
+    <button type="button" class="nav-item" data-target="view-chat">💬<span>Chat & AI</span></button>
+    <button type="button" class="nav-item" data-target="view-profile">👤<span>Profilo</span></button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
